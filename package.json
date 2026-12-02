@@ -1,0 +1,22 @@
+{
+  "name": "namste-node-project",
+  "version": "1.0.0",
+  "description": "Namste Node Project ",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sahilattar8786/Namste-Node-Project.git"
+  },
+  "keywords": [
+    "Node"
+  ],
+  "author": "sahil",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/Sahilattar8786/Namste-Node-Project/issues"
+  },
+  "homepage": "https://github.com/Sahilattar8786/Namste-Node-Project#readme"
+}
